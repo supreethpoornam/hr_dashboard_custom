@@ -1,0 +1,70 @@
+{
+    "doctype": "DocType",
+    "name": "Employee Attendance Summary",
+    "module": "HR",
+    "custom": 1,
+    "autoname": "field:employee + '-' + field:month",
+    "fields": [
+      {
+        "fieldname": "employee",
+        "label": "Employee",
+        "fieldtype": "Link",
+        "options": "Employee",
+        "reqd": 1
+      },
+      {
+        "fieldname": "month",
+        "label": "Month",
+        "fieldtype": "Date",
+        "description": "Month for the summary",
+        "reqd": 1
+      },
+      {
+        "fieldname": "working_days",
+        "label": "Working Days",
+        "fieldtype": "Int",
+        "read_only": 1
+      },
+      {
+        "fieldname": "offs",
+        "label": "Offs",
+        "fieldtype": "Int",
+        "read_only": 1
+      },
+      {
+        "fieldname": "public_holidays",
+        "label": "Public Holidays",
+        "fieldtype": "Int",
+        "read_only": 1
+      },
+      {
+        "fieldname": "leaves_taken",
+        "label": "Leaves Taken",
+        "fieldtype": "Int",
+        "read_only": 1
+      },
+      {
+        "fieldname": "leaves_pending",
+        "label": "Leaves Pending",
+        "fieldtype": "Int",
+        "read_only": 1
+      }
+    ],
+    "permissions": [
+      {
+        "role": "HR Manager",
+        "read": 1,
+        "write": 1,
+        "create": 1,
+        "delete": 1
+      },
+      {
+        "role": "Employee",
+        "read": 1
+      }
+    ],
+    "issingle": 0,
+    "track_changes": 1,
+    "hide_toolbar": 0
+  }
+  

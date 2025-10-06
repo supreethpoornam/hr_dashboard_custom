@@ -5,8 +5,22 @@ app_description = "Hr Dashboard Custom"
 app_email = "erp@poornam.com"
 app_license = "mit"
 
+
+
+
 # Apps
 # ------------------
+
+
+# Add JS for desk (for DocType)
+doctype_js = {
+    "Employee Attendance Summary": "hr_dashboard_custom/public/js/employee_attendance_summary.js",
+    "Employee Attendance Dashboard": "hr_dashboard_custom/public/js/employee_attendance_dashboard.js"
+}
+# # Custom page JS
+# app_include_js = [
+#     "/assets/hr_dashboard_custom/js/employee_attendance_dashboard.js"
+# ]
 
 # required_apps = []
 

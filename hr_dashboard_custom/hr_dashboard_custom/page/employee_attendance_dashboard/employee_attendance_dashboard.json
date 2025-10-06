@@ -1,0 +1,8 @@
+{
+  "doctype": "Page",
+  "name": "employee_attendance_dashboard",
+  "title": "Employee Attendance Dashboard",
+  "module": "HR dashboard Custom",
+  "system_page": 0,
+  "custom": 1
+}
